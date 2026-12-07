@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Tools4Genz InvoiceGen</title>
+  <meta name="description" content="Privacy Policy for Tools4Genz InvoiceGen (https://invoice.tools4genz.com/), including local data handling, cookies, and Google AdSense disclosures." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tools4Genz (Alok Modanwal)" />
+  <link rel="canonical" href="https://invoice.tools4genz.com/privacy-policy.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --t4g-bg: #f8fafc;
+      --t4g-surface: #ffffff;
+      --t4g-border: #e2e8f0;
+      --t4g-text: #0f172a;
+      --t4g-muted: #475569;
+      --t4g-primary: #2563eb;
+      --t4g-primary-dark: #1d4ed8;
+      --t4g-primary-soft: #eff6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--t4g-bg);
+      color: var(--t4g-text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a { color: var(--t4g-primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .t4g-container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .t4g-header {
+      background: var(--t4g-surface);
+      border-bottom: 1px solid var(--t4g-border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .t4g-header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    .t4g-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--t4g-text);
+      text-decoration: none;
+    }
+    .t4g-brand:hover { text-decoration: none; color: var(--t4g-primary); }
+    .t4g-badge {
+      background: var(--t4g-primary-soft);
+      color: var(--t4g-primary);
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .t4g-nav {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .t4g-nav a { color: var(--t4g-muted); padding: 4px 8px; border-radius: 6px; }
+    .t4g-nav a.active, .t4g-nav a:hover {
+      color: var(--t4g-primary);
+      background: var(--t4g-primary-soft);
+      text-decoration: none;
+    }
+    main {
+      flex: 1;
+      padding: 36px 0 56px;
+    }
+    .t4g-card {
+      background: var(--t4g-surface);
+      border: 1px solid var(--t4g-border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .t4g-card h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+      color: var(--t4g-text);
+    }
+    .t4g-subtitle {
+      margin: 0 0 24px;
+      color: var(--t4g-muted);
+      font-size: 0.98rem;
+    }
+    .t4g-card h2 {
+      margin: 26px 0 10px;
+      font-size: 1.18rem;
+      color: var(--t4g-text);
+      border-bottom: 1px solid var(--t4g-border);
+      padding-bottom: 6px;
+    }
+    .t4g-card p, .t4g-card li {
+      color: #334155;
+      font-size: 0.96rem;
+    }
+    .t4g-card ul { padding-left: 20px; margin: 10px 0 16px; }
+    .t4g-card li { margin-bottom: 6px; }
+    .t4g-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 20px 0;
+    }
+    .t4g-box {
+      background: var(--t4g-bg);
+      border: 1px solid var(--t4g-border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .t4g-box h3 { margin: 0 0 6px; font-size: 1rem; color: var(--t4g-text); }
+    .t4g-box p { margin: 0; font-size: 0.92rem; }
+    .t4g-notice {
+      background: var(--t4g-primary-soft);
+      border-left: 4px solid var(--t4g-primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-size: 0.94rem;
+    }
+    .t4g-form { display: grid; gap: 14px; margin-top: 16px; max-width: 600px; }
+    .t4g-form label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 4px; color: var(--t4g-text); }
+    .t4g-form input, .t4g-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+    .t4g-form input:focus, .t4g-form textarea:focus {
+      outline: none;
+      border-color: var(--t4g-primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+    }
+    .t4g-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--t4g-primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 11px 18px;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .t4g-btn:hover { background: var(--t4g-primary-dark); text-decoration: none; }
+    .t4g-footer {
+      background: var(--t4g-surface);
+      border-top: 1px solid var(--t4g-border);
+      padding: 20px 0;
+      font-size: 0.88rem;
+      color: var(--t4g-muted);
+    }
+    .t4g-footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .t4g-footer-links { display: flex; gap: 14px; flex-wrap: wrap; }
+    @media (max-width: 640px) {
+      .t4g-card { padding: 22px 18px; }
+      .t4g-card h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="t4g-header">
+    <div class="t4g-container t4g-header-inner">
+      <a href="/" class="t4g-brand">
+        <span>Tools4Genz InvoiceGen</span>
+        <span class="t4g-badge">Tools4Genz</span>
+      </a>
+      <nav class="t4g-nav" aria-label="Primary Navigation">
+        <a href="/">Use Tool</a>
+        <a href="/about.html" class="">About</a>
+        <a href="/contact.html" class="">Contact</a>
+        <a href="/privacy-policy.html" class="active">Privacy Policy</a>
+        <a href="/terms.html" class="">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="t4g-container">
+      <article class="t4g-card">
+        
+      <h1>Privacy Policy</h1>
+      <p class="t4g-subtitle">Effective Date: December 7, 2026 &middot; Applies to <strong>Tools4Genz InvoiceGen</strong> (<a href="https://invoice.tools4genz.com/">https://invoice.tools4genz.com/</a>)</p>
+
+      <p>At <strong>Tools4Genz</strong>, accessible from <a href="https://invoice.tools4genz.com/">https://invoice.tools4genz.com/</a> and <a href="https://tools4genz.com/">https://tools4genz.com/</a>, protecting your privacy is a core priority. This Privacy Policy explains what information is processed when you use Tools4Genz InvoiceGen, how cookies and advertising technologies work, and what rights you have.</p>
+
+      <h2>1. Local Browser Processing &amp; Information We Collect</h2>
+      <p>Client names, line items, and invoice numbers remain strictly in your browser session and are never stored on our servers.</p>
+      <p>Like most standard websites, our edge hosting provider (Cloudflare) may temporarily process standard technical request metadata such as IP address, browser type, referring page, and timestamps in server logs strictly for security, DDoS mitigation, and performance reliability.</p>
+      <p>If you contact us directly via email (<a href="mailto:alokmodanwal940@gmail.com">alokmodanwal940@gmail.com</a>) or phone (<a href="tel:+919016138307">+91 9016138307</a>), we only use the information you voluntarily provide to respond to your inquiry.</p>
+
+      <h2>2. Cookies &amp; Local Storage</h2>
+      <p>Tools4Genz InvoiceGen may use browser <code>localStorage</code> or essential cookies to remember interface preferences (such as selected settings or high scores). You can clear or disable cookies and site storage at any time through your browser settings.</p>
+
+      <h2>3. Google AdSense &amp; Third-Party Advertising Partners</h2>
+      <p>We partner with third-party advertising networks, including <strong>Google AdSense</strong> and other ad partners, to keep Tools4Genz InvoiceGen free for all users:</p>
+      <ul>
+        <li>Third-party vendors, including Google, use cookies (such as the DoubleClick / DART cookie) to serve ads based on a user's prior visits to this website or other websites on the Internet.</li>
+        <li>Google's use of advertising cookies enables it and its partners to serve ads to users based on their visit to https://invoice.tools4genz.com and/or other sites on the Internet.</li>
+        <li>Users may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
+        <li>Alternatively, you can opt out of third-party vendors' use of cookies for personalized advertising by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info/choices</a>.</li>
+      </ul>
+      <p>Tools4Genz has no access to or control over cookies placed by third-party advertisers.</p>
+
+      <h2>4. GDPR Data Protection Rights (EEA &amp; UK Users)</h2>
+      <p>If you are located in the European Economic Area or the United Kingdom, you have the right to request access, rectification, erasure, restriction, objection to processing, and data portability regarding any personal data we hold. Contact us at <a href="mailto:alokmodanwal940@gmail.com">alokmodanwal940@gmail.com</a> to exercise these rights.</p>
+
+      <h2>5. CCPA / CPRA Privacy Rights (California Users)</h2>
+      <p>California residents have the right to request disclosure of categories of personal data collected, request deletion of personal data, and opt out of the sale or sharing of personal data for cross-context behavioral advertising via the Google Ads Settings and AboutAds links above.</p>
+
+      <h2>6. Children's Information</h2>
+      <p>Tools4Genz InvoiceGen does not knowingly collect personally identifiable information from children under the age of 13. If you believe a child provided personal information through direct contact, please notify us immediately at <a href="mailto:alokmodanwal940@gmail.com">alokmodanwal940@gmail.com</a> so we can remove it promptly.</p>
+
+      <h2>7. Updates &amp; Contact</h2>
+      <p>We may update this Privacy Policy periodically; any changes will be posted on this page with an updated effective date. If you have questions about this policy, contact:</p>
+      <ul>
+        <li><strong>Publisher:</strong> Tools4Genz (Alok Modanwal)</li>
+        <li><strong>Email:</strong> <a href="mailto:alokmodanwal940@gmail.com">alokmodanwal940@gmail.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+919016138307">+91 9016138307</a></li>
+      </ul>
+    
+      </article>
+    </div>
+  </main>
+
+  <footer class="t4g-footer">
+    <div class="t4g-container t4g-footer-inner">
+      <span>&copy; 2026 <a href="https://tools4genz.com/" rel="noopener">Tools4Genz</a> &middot; Operated by Alok Modanwal</span>
+      <nav class="t4g-footer-links" aria-label="Legal and Info">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms &amp; Disclaimer</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
