@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Invoice &amp; Freelance Quote Generator (PDF) | Tools4Genz</title>
+  <meta name="description" content="Create professional PDF invoices and freelance quotes in USD, GBP, EUR, CAD, AUD, or INR. Add line items, tax, discounts, and print or save as PDF instantly." />
+  <meta name="keywords" content="free invoice generator, pdf invoice maker, freelance invoice template, quote generator, tools4genz, tools 4 genz, toolsforgenz, tools for genz" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Tools4Genz (Tools 4 Genz)" />
+  <link rel="canonical" href="https://invoice.tools4genz.com/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <meta property="og:title" content="Free Invoice &amp; Quote Generator (PDF) | Tools4Genz" />
+  <meta property="og:description" content="Create clean PDF invoices in seconds with multi-currency, tax, and discount support." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://invoice.tools4genz.com/" />
+  <meta property="og:site_name" content="Tools4Genz" />
+
+  <!-- Monetag Vignette Banner (Zone 12435912) -->
+  <script>(function(s){s.dataset.zone='12435912',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+  <!-- Monetag In-Page Push (Zone 11873717) -->
+  <script>(function(s){s.dataset.zone='11873717',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Tools4Genz Invoice & Quote Generator",
+    "alternateName": ["Tools 4 Genz", "ToolsForGenz", "Tools For Genz"],
+    "url": "https://invoice.tools4genz.com/",
+    "description": "Free online invoice and quote generator with multi-currency, tax, and PDF print export.",
+    "applicationCategory": "BusinessApplication",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tools4Genz",
+      "alternateName": ["Tools 4 Genz", "ToolsForGenz", "Tools For Genz"],
+      "url": "https://tools4genz.com/"
+    },
+    "operatingSystem": "Any"
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+          </svg>
+        </span>
+        <span class="brand-name">InvoiceGen <span class="brand-sub">/ Tools4Genz</span></span>
+      </a>
+      <span class="badge-pill">USD · GBP · EUR · INR</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <aside class="card">
+        <h1 class="card-title">Invoice Details</h1>
+        <div class="form-stack">
+          <div class="form-row">
+            <div class="field">
+              <label for="docType">Document Type</label>
+              <select id="docType" class="select">
+                <option value="INVOICE" selected>INVOICE</option>
+                <option value="QUOTE">QUOTE / ESTIMATE</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="currency">Currency</label>
+              <select id="currency" class="select">
+                <option value="$" selected>USD ($)</option>
+                <option value="£">GBP (£)</option>
+                <option value="€">EUR (€)</option>
+                <option value="CA$">CAD (CA$)</option>
+                <option value="A$">AUD (A$)</option>
+                <option value="₹">INR (₹)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="invNumber">Invoice #</label>
+              <input id="invNumber" class="input" type="text" value="INV-2026-001" />
+            </div>
+            <div class="field">
+              <label for="dueDate">Due Date</label>
+              <input id="dueDate" class="input" type="text" value="Dec 21, 2026" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="fromInfo">From (Your Business / Name &amp; Address)</label>
+            <textarea id="fromInfo" class="textarea">Tools4Genz Studio
+hello@tools4genz.com
+New York, NY</textarea>
+          </div>
+
+          <div class="field">
+            <label for="toInfo">Bill To (Client Name &amp; Address)</label>
+            <textarea id="toInfo" class="textarea">Acme Corp
+accounts@acme.com
+San Francisco, CA</textarea>
+          </div>
+
+          <div class="field">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <label>Line Items</label>
+              <button id="addItemBtn" type="button" class="btn btn-sm">+ Add Item</button>
+            </div>
+            <div id="itemsEditor" class="form-stack"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="taxPct">Tax (%)</label>
+              <input id="taxPct" class="input" type="number" min="0" max="50" step="0.5" value="10" />
+            </div>
+            <div class="field">
+              <label for="discPct">Discount (%)</label>
+              <input id="discPct" class="input" type="number" min="0" max="90" step="0.5" value="0" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notesInput">Payment Notes</label>
+            <input id="notesInput" class="input" type="text" value="Thank you for your business. Payment due within 14 days." />
+          </div>
+        </div>
+      </aside>
+
+      <section class="card">
+        <div class="card-title no-print">
+          <span>Live Printable Invoice</span>
+          <button id="printBtn" type="button" class="btn btn-primary btn-sm">Print / Save PDF</button>
+        </div>
+        <div id="invoiceSheet" class="sheet"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Tools4Genz (Tools 4 Genz · ToolsForGenz)</span>
+      <nav class="footer-links" aria-label="Tools4Genz Network">
+        <a href="https://tools4genz.com/" rel="noopener">Tools4Genz Home</a>
+        <a href="https://mortgage.tools4genz.com/" rel="noopener">Mortgage</a>
+        <a href="https://paycheck.tools4genz.com/" rel="noopener">Paycheck</a>
+        <a href="https://feecalc.tools4genz.com/" rel="noopener">Fee Calc</a>
+        <a href="https://ats.tools4genz.com/" rel="noopener">ATS Matcher</a>
+        <a href="https://invoice.tools4genz.com/" rel="noopener">Invoice</a>
+        <a href="https://drop.tools4genz.com/" rel="noopener">P2P Drop</a>
+        <a href="https://games.tools4genz.com/" rel="noopener">Arcade</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
