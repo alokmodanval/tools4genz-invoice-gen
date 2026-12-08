@@ -139,6 +139,11 @@
   printBtn.addEventListener("click", () => window.print());
   fields.forEach((id) => els[id].addEventListener("input", renderSheet));
 
+  const qp = new URLSearchParams(window.location.search);
+  if (qp.get("type") && els.docType) els.docType.value = qp.get("type");
+  if (qp.get("currency") && els.currency) els.currency.value = qp.get("currency");
+  if (qp.get("tax") !== null && els.taxPct && !isNaN(Number(qp.get("tax")))) els.taxPct.value = qp.get("tax");
+
   renderItemsEditor();
   renderSheet();
 })();
